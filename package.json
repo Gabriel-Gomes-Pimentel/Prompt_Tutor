@@ -1,0 +1,11 @@
+{
+  "name": "novaideia-root",
+  "private": true,
+  "scripts": {
+    "start": "npm --prefix api run start",
+    "dev": "npm --prefix api run dev",
+    "stop": "npm --prefix api run stop",
+    "test": "npm --prefix api run test",
+    "test:api": "npm --prefix api run test:api"
+  }
+}

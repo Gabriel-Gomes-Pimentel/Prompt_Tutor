@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Inteligência de Arquitetura</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Agente de Inteligência de Arquitetura</h1>
+    <p class="subtitle">Digite um prompt técnico para evoluir o documento de skill.</p>
+
+    <label for="promptInput">Prompt do desenvolvedor</label>
+    <textarea id="promptInput" rows="8" placeholder="Ex: Adicionar autenticação JWT, rate limit de 100 req/min por IP e cache Redis para sessões."></textarea>
+
+    <div class="actions">
+      <button id="sendBtn">Analisar Prompt</button>
+      <button id="clearBtn" class="secondary">Limpar</button>
+    </div>
+
+    <section class="result-block">
+      <h2>Resposta</h2>
+      <pre id="result">Nenhuma requisição enviada ainda.</pre>
+    </section>
+  </main>
+
+  <script src="./app.js"></script>
+</body>
+</html>

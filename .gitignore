@@ -1,0 +1,16 @@
+# Node dependencies
+node_modules/
+api/node_modules/
+
+# Environment files
+.env
+api/.env
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
